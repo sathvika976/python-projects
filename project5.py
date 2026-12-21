@@ -3,7 +3,7 @@ import requests
 from datetime import datetime
 
 # Enter your OpenWeather API key
-API_KEY = "6684be5b01b9c804670df71cb72455bd"
+API_KEY = "Api key"
 
 BASE_URL = "https://api.openweathermap.org/data/2.5"
 
